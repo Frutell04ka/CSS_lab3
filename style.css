@@ -1,0 +1,251 @@
+.name {
+	background: linear-gradient(to top, #b3e5fc, #0288d1);
+	font-size: 60px;
+	font-family: arial;
+	font-style: italic;
+	color: #ffffff;
+	text-align: center;
+	display: block;
+	padding: 3px;
+	margin-bottom: 8px;
+}
+
+.menu {
+	background: #b3e5fc;
+	height: 50px;
+	box-shadow: 5px 3px rgb(165, 165, 165);
+}
+
+.menu .pt {
+	background: linear-gradient(to bottom, #e1f5fe, #0288d1);
+	text-decoration: none;
+	font-size: 20px;
+	text-align: center;
+	display: block;
+	float: left;
+	border-style: solid;
+	border-width: 0 0.5px 0 0;
+	border-radius: 4px;
+	padding: 13px 35px;
+	margin: 0 1px;
+	color: #ffffff;
+	text-transform: uppercase;
+	font-weight: 700;
+}
+
+.menu .pt:hover {
+	background: linear-gradient(to bottom, #81d4fa, #0277bd);
+}
+
+.menu div {
+	font-size: 20px;
+	text-align: center;
+	display: block;
+	float: left;
+	position: relative;
+}
+
+.menu div .drop {
+	position: absolute;
+	display: none;
+	top: 100%;
+	left: 0%;
+}
+
+.drop_item {
+	text-decoration: none;
+	display: block;
+	background: linear-gradient(to bottom, #e1f5fe, #0288d1);
+	color: #ffffff;
+	border-style: solid;
+	border-width: 0 0.5px 0 0;
+	border-radius: 4px;
+	padding: 13px 35px;
+}
+
+.drop_item:hover {
+	background: linear-gradient(to bottom, #81d4fa, #0277bd);
+}
+
+.menu div:hover div {
+	display: block;
+}
+
+.left {
+	float: left;
+	display: block;
+	background: linear-gradient(to bottom, #e1f5fe, #81d4fa);
+	color: black;
+	border-style: solid;
+	border-radius: 4px;
+	width: 15%;
+	margin-top: 10px;
+	box-shadow: 5px 3px rgb(165, 165, 165);
+	padding-top: 0.1px;
+}
+
+.left .pt {
+	background: linear-gradient(to bottom, #e1f5fe, #0288d1);
+	text-decoration: none;
+	font-size: 20px;
+	text-align: center;
+	display: block;
+	border-radius: 4px;
+	padding: 13px 35px;
+	margin: 0 1px;
+	color: #ffffff;
+	text-transform: uppercase;
+	font-weight: 700;
+	width: 150px;
+}
+
+.left .pt:hover {
+	background: linear-gradient(to bottom, #81d4fa, #0277bd);
+}
+
+.left div {
+	font-size: 20px;
+	text-align: center;
+	display: block;
+	position: relative;
+}
+
+.left div .drop {
+	position: absolute;
+	display: none;
+	top: 0%;
+	left: 100%;
+}
+
+.item {
+	text-decoration: none;
+	display: block;
+	background: linear-gradient(to bottom, #e1f5fe, #0288d1);
+	color: #ffffff;
+	border-radius: 4px;
+	padding: 13px 35px;
+}
+
+.item:hover {
+	background: linear-gradient(to bottom, #81d4fa, #0277bd);
+}
+
+.left div:hover div {
+	display: block;
+}
+
+.right {
+	position: relative;
+	float: right;
+	display: block;
+	background: linear-gradient(to bottom, #e1f5fe, #81d4fa);
+	color: black;
+	border-radius: 4px;
+	width: 15%;
+	margin-top: 10px;
+	box-shadow: 5px 3px rgb(165, 165, 165);
+	padding-top: 0.1px;
+}
+
+.right .pt {
+	background: linear-gradient(to bottom, #e1f5fe, #0288d1);
+	text-decoration: none;
+	font-size: 20px;
+	text-align: center;
+	display: block;
+	border-radius: 4px;
+	padding: 13px 35px;
+	margin: 0 1px;
+	color: #ffffff;
+	text-transform: uppercase;
+	font-weight: 700;
+	width: 150px;
+}
+
+.right .pt:hover {
+	background: linear-gradient(to bottom, #81d4fa, #0277bd);
+}
+
+.right div {
+	font-size: 20px;
+	text-align: center;
+	display: block;
+}
+
+.right div .drop {
+	display: none;
+	position: relative;
+	top: 100%;
+	left: 0%;
+}
+
+.drop_ {
+	display: block;
+	background: linear-gradient(to bottom, #e1f5fe, #0288d1);
+	text-decoration: none;
+	border-radius: 4px;
+	color: #ffffff;
+	padding: 13px 35px;
+	width: 150px;
+}
+
+.drop_:hover {
+	background: linear-gradient(to bottom, #81d4fa, #0277bd);
+}
+
+.right div:hover div {
+	display: block;
+}
+
+.center {
+	display: block;
+	background: linear-gradient(to bottom, #e1f5fe, #b3e5fc);
+	border-radius: 4px;
+	margin-top: 10px;
+	box-shadow: 5px 3px rgb(165, 165, 165);
+	overflow: hidden;
+}
+
+.center .pt {
+	display: inline-block;
+	padding: 5px;
+	width: 170px;
+	height: 170px;
+	margin: 10px;
+	margin-top: 20px;
+	border-radius: 5px;
+	background: white;
+	box-shadow: 5px 5px 8px rgba(0, 0, 0, 0.3);
+}
+
+.center div {
+	text-align: center;
+	display: block;
+	float: left;
+	position: relative;
+}
+
+.center div .dr {
+	position: absolute;
+	display: none;
+	bottom: 10px;
+	left: 10px;
+	width: 91%;
+}
+
+.dr_item {
+	text-decoration: none;
+	display: block;
+	background: rgba(2, 136, 209, 0.7);
+	color: #ffffff;
+	font-size: 20px;
+	padding: 12px 16px;
+}
+
+.dr_item:hover {
+	background: rgba(2, 136, 209, 0.9);
+}
+
+.center div:hover div {
+	display: block;
+}
