@@ -50,6 +50,7 @@
 	display: none;
 	top: 100%;
 	left: 0%;
+	z-index: 10;
 }
 
 .drop_item {
@@ -115,6 +116,7 @@
 	display: none;
 	top: 0%;
 	left: 100%;
+	z-index: 10;
 }
 
 .item {
@@ -177,6 +179,7 @@
 	position: relative;
 	top: 100%;
 	left: 0%;
+	z-index: 10;
 }
 
 .drop_ {
@@ -231,6 +234,7 @@
 	bottom: 10px;
 	left: 10px;
 	width: 91%;
+	z-index: 10;
 }
 
 .dr_item {
